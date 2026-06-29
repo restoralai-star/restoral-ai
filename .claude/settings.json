@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -o /tmp/now.html -w \"status: %{http_code}\\\\n\" http://localhost:3000/)",
+      "PowerShell(Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep -Milliseconds 700; $remaining = \\(Get-Process node -ErrorAction SilentlyContinue | Measure-Object\\).Count; Write-Output \"node processes remaining: $remaining\")",
+      "Bash(rm -rf .next node_modules/.cache && echo \"cleaned\" *)",
+      "Bash(xargs echo \"tailwind class hits:\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}
