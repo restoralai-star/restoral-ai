@@ -20,7 +20,7 @@ export const BRAND = {
   legal: "RestoralAI Technologies Pvt Ltd",
   year: 2026,
   email: "restoralai@gmail.com",
-  phone: "+91 74048 01932",
+  phone: "+91 87965 63370",
   address:
     "Plot No 90, Cabin No. 2, Mehrauli Road, Sector 14, Gurugram 122001, Haryana, India",
 };
@@ -251,6 +251,8 @@ export interface Testimonial {
   name: string;
   role: string;
   tier: string;
+  /** Optional photo (e.g. a real table-side QR setup we built for the client). */
+  image?: string;
 }
 
 export const TESTIMONIALS: Testimonial[] = [
@@ -284,24 +286,27 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     quote:
-      "RestoralAI ne hamare liye QR menu banaya — ab customer table par baithte hi scan karke poora menu dekh lete hain. No more printing costs, aur menu update karna ek minute ka kaam hai.",
+      "RestoralAI ne hamare har table par QR laga diya — customer baithte hi scan karke har dish ki photo ke saath menu dekhte hain aur wahin se order kar dete hain. Waiter ka chakkar khatam, order bilkul sahi aate hain, aur printing cost zero.",
     name: "Shree Ram Dhaba",
     role: "Family Dhaba",
-    tier: "Menu QR",
+    tier: "Table QR Ordering",
+    image: "/images/reviews/table-qr-1.jpg",
   },
   {
     quote:
-      "The digital QR menu looks clean and professional. Customers love how fast it loads, and we can change prices or add dishes anytime without reprinting. Highly recommended for any restaurant.",
+      "RestoralAI built our table-side QR ordering system from scratch. Guests scan the QR at their table, browse every dish with real photos, and place orders directly — no waiting for a waiter. Sales of our top dishes went up once customers could actually see the food.",
     name: "HR 26 Dhaba",
     role: "Highway Dhaba",
-    tier: "Menu QR",
+    tier: "Table QR Ordering",
+    image: "/images/reviews/table-qr-2.jpg",
   },
   {
     quote:
-      "We switched to RestoralAI's QR menu and the response has been excellent. It's quick, contactless, and our guests find it very convenient. Service and support were top-notch.",
+      "We worked with the RestoralAI team to set up QR codes on every table for contactless food ordering. The food images make the menu look premium, orders flow straight to the kitchen, and we can update dishes or prices anytime. Service and support were top-notch.",
     name: "Moti Mahal Delux",
     role: "Restaurant",
-    tier: "Menu QR",
+    tier: "Table QR Ordering",
+    image: "/images/reviews/table-qr-3.jpg",
   },
 ];
 

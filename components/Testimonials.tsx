@@ -30,6 +30,14 @@ export default function Testimonials() {
                   />
                 ))}
               </div>
+              {t.image && (
+                <img
+                  src={t.image}
+                  alt={`QR code on a table at ${t.name}`}
+                  loading="lazy"
+                  className="mt-4 h-44 w-full rounded-xl object-cover"
+                />
+              )}
               <blockquote className="mt-4 text-[0.95rem] leading-relaxed text-ink-soft">
                 &ldquo;{t.quote}&rdquo;
               </blockquote>
