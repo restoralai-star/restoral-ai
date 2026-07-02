@@ -4,7 +4,6 @@ import {
   Clapperboard,
   Bot,
   Target,
-  Mail,
   Zap,
   FileText,
   Share2,
@@ -88,11 +87,6 @@ export const TOOLS: Tool[] = [
     icon: Target,
     title: "AI Lead Generation",
     desc: "Find, qualify, and reach your ideal customers automatically. AI identifies high-intent prospects and drafts outreach.",
-  },
-  {
-    icon: Mail,
-    title: "AI Email Marketing",
-    desc: "Personalized email campaigns that write themselves. Segment, send, and optimize with AI-driven insights.",
   },
   {
     icon: Zap,
@@ -209,7 +203,6 @@ export const PLANS: Plan[] = [
       "AI Video Generator",
       "AI Chatbot Builder",
       "Social Media Tools",
-      "AI Email Marketing",
       "Priority email support",
       "Unlimited projects",
     ],
