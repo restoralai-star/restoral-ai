@@ -66,7 +66,7 @@ export const TOOLS: Tool[] = [
   {
     icon: PenLine,
     title: "AI Content Generator",
-    desc: "Create blogs, captions, ads, and marketing copy in seconds. Trained on top-performing content across industries.",
+    desc: "Create blogs, captions, and ads in seconds. Trained on top-performing content across industries.",
   },
   {
     icon: ImageIcon,
@@ -125,7 +125,7 @@ export const AUDIENCES: Audience[] = [
   {
     icon: Rocket,
     title: "Startups",
-    desc: "Move at startup speed without a big team. Marketing, sales, and support — all automated with AI.",
+    desc: "Move at startup speed without a big team. Sales and support — all automated with AI.",
   },
   {
     icon: Building2,
@@ -265,9 +265,9 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     quote:
-      "We launched our entire email marketing campaign using RestoralAI in one afternoon. The AI understood our brand voice perfectly. Incredible tool.",
+      "We launched our entire email campaign using RestoralAI in one afternoon. The AI understood our brand voice perfectly. Incredible tool.",
     name: "Sneha Reddy",
-    role: "Marketing Lead, TechStart India",
+    role: "Growth Lead, TechStart India",
     tier: "Business",
   },
   {
