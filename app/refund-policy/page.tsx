@@ -1,7 +1,7 @@
 import LegalPage from "@/components/LegalPage";
 import { BRAND } from "@/lib/data";
 
-export const metadata = { title: "Refund Policy — RestoralAI" };
+export const metadata = { title: "Refund Policy — RESTORALQ" };
 
 export default function RefundPolicyPage() {
   return (

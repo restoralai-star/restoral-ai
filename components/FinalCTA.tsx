@@ -16,7 +16,7 @@ export default function FinalCTA() {
               <span className="text-brand-600">Your Business Today</span>
             </h2>
             <p className="mx-auto mt-5 max-w-md text-ink-muted">
-              Join thousands of businesses already using RestoralAI.
+              Join thousands of businesses already using RESTORALQ.
             </p>
 
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">

@@ -19,7 +19,7 @@ export default function Logo({ className = "" }: { className?: string }) {
         </svg>
       </span>
       <span className="font-serif text-[1.35rem] font-semibold tracking-tight text-ink">
-        Restoral<span className="text-brand-600">AI</span>
+        RESTORAL<span className="text-brand-600">Q</span>
       </span>
     </Link>
   );

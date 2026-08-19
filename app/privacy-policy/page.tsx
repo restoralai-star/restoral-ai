@@ -1,7 +1,7 @@
 import LegalPage from "@/components/LegalPage";
 import { BRAND } from "@/lib/data";
 
-export const metadata = { title: "Privacy Policy — RestoralAI" };
+export const metadata = { title: "Privacy Policy — RESTORALQ" };
 
 export default function PrivacyPolicyPage() {
   return (

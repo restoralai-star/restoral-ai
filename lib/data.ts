@@ -15,8 +15,8 @@ import {
 } from "lucide-react";
 
 export const BRAND = {
-  name: "RestoralAI",
-  legal: "RestoralAI Technologies Pvt Ltd",
+  name: "RESTORALQ",
+  legal: "RESTORALQ Technologies Pvt Ltd",
   year: 2026,
   email: "restoralai@gmail.com",
   phone: "+91 87965 63370",
@@ -251,21 +251,21 @@ export interface Testimonial {
 export const TESTIMONIALS: Testimonial[] = [
   {
     quote:
-      "RestoralAI cut our content production time by 80%. What used to take a team of 5 writers now happens in minutes. Our clients are blown away by the quality.",
+      "RESTORALQ cut our content production time by 80%. What used to take a team of 5 writers now happens in minutes. Our clients are blown away by the quality.",
     name: "Priya Sharma",
     role: "Founder, ContentFlow Agency",
     tier: "Business",
   },
   {
     quote:
-      "The AI Image Generator alone is worth the price. I've replaced 3 separate subscriptions with just RestoralAI. My output is 10x what it used to be.",
+      "The AI Image Generator alone is worth the price. I've replaced 3 separate subscriptions with just RESTORALQ. My output is 10x what it used to be.",
     name: "Arjun Mehta",
     role: "Freelance Designer & Creator",
     tier: "Pro",
   },
   {
     quote:
-      "We launched our entire email campaign using RestoralAI in one afternoon. The AI understood our brand voice perfectly. Incredible tool.",
+      "We launched our entire email campaign using RESTORALQ in one afternoon. The AI understood our brand voice perfectly. Incredible tool.",
     name: "Sneha Reddy",
     role: "Growth Lead, TechStart India",
     tier: "Business",
@@ -279,7 +279,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     quote:
-      "RestoralAI ne hamare har table par QR laga diya — customer baithte hi scan karke har dish ki photo ke saath menu dekhte hain aur wahin se order kar dete hain. Waiter ka chakkar khatam, order bilkul sahi aate hain, aur printing cost zero.",
+      "RESTORALQ ne hamare har table par QR laga diya — customer baithte hi scan karke har dish ki photo ke saath menu dekhte hain aur wahin se order kar dete hain. Waiter ka chakkar khatam, order bilkul sahi aate hain, aur printing cost zero.",
     name: "Shree Ram Dhaba",
     role: "Family Dhaba",
     tier: "Table QR Ordering",
@@ -287,7 +287,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     quote:
-      "RestoralAI built our table-side QR ordering system from scratch. Guests scan the QR at their table, browse every dish with real photos, and place orders directly — no waiting for a waiter. Sales of our top dishes went up once customers could actually see the food.",
+      "RESTORALQ built our table-side QR ordering system from scratch. Guests scan the QR at their table, browse every dish with real photos, and place orders directly — no waiting for a waiter. Sales of our top dishes went up once customers could actually see the food.",
     name: "HR 26 Dhaba",
     role: "Highway Dhaba",
     tier: "Table QR Ordering",
@@ -295,7 +295,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     quote:
-      "We worked with the RestoralAI team to set up QR codes on every table for contactless food ordering. The food images make the menu look premium, orders flow straight to the kitchen, and we can update dishes or prices anytime. Service and support were top-notch.",
+      "We worked with the RESTORALQ team to set up QR codes on every table for contactless food ordering. The food images make the menu look premium, orders flow straight to the kitchen, and we can update dishes or prices anytime. Service and support were top-notch.",
     name: "Moti Mahal Delux",
     role: "Restaurant",
     tier: "Table QR Ordering",

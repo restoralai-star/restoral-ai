@@ -16,11 +16,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "RestoralAI — The AI Platform That Grows Your Business",
+  title: "RESTORALQ — The AI Platform That Grows Your Business",
   description:
-    "An intelligent business solution suite by RestoralAI Technologies, providing advanced AI-driven tools to streamline operations, data analytics, and digital transformation.",
+    "An intelligent business solution suite by RESTORALQ Technologies, providing advanced AI-driven tools to streamline operations, data analytics, and digital transformation.",
   openGraph: {
-    title: "RestoralAI AI Portal",
+    title: "RESTORALQ AI Portal",
     description:
       "Generate content, create images, build chatbots, automate emails, and capture leads — all from one elegant platform. Starting at just ₹100/month.",
     type: "website",

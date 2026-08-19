@@ -1,6 +1,6 @@
-# RestoralAI — Next.js + Tailwind
+# RESTORALQ — Next.js + Tailwind
 
-A faithful rebuild of the RestoralAI landing page in **Next.js 14 (App Router)** + **TypeScript** + **Tailwind CSS**.
+A faithful rebuild of the RESTORALQ landing page in **Next.js 14 (App Router)** + **TypeScript** + **Tailwind CSS**.
 
 ## Getting started
 

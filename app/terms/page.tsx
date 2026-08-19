@@ -1,7 +1,7 @@
 import LegalPage from "@/components/LegalPage";
 import { BRAND } from "@/lib/data";
 
-export const metadata = { title: "Terms & Conditions — RestoralAI" };
+export const metadata = { title: "Terms & Conditions — RESTORALQ" };
 
 export default function TermsPage() {
   return (
